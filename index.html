@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CruiseCentral | Your World of Cruising, All in One Place</title>
+  <meta name="description" content="Explore cruise ships, cruise lines, destinations and planning tools in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" style="--img:url('images/hero.jpg')">
+      <div class="container hero-inner">
+        <h1>Your World of Cruising Starts Here.</h1>
+        <p>Browse ships, compare cruise lines, explore destinations and plan your trip with CruiseCentral.</p>
+        <form class="search" action="search.html" role="search">
+          <label class="sr" for="q">Search CruiseCentral</label>
+          <input id="q" name="q" type="search" placeholder="Search ships, cruise lines, ports, destinations">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="ships.html">Explore cruise ships</a>
+          <a class="btn btn-ghost" href="destinations.html">Explore destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED SHIPS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>Featured cruise ships</h2><a href="ships.html">View all ships</a></div>
+        <div class="grid grid-3" id="featured-ships"></div>
+      </div>
+    </section>
+
+    <!-- CRUISE LINES -->
+    <section class="section tint">
+      <div class="container">
+        <div class="section-head"><h2>Explore cruise lines</h2><a href="cruise-lines.html">View all cruise lines</a></div>
+        <div class="chips" id="cruise-lines"></div>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>Popular destinations</h2><a href="destinations.html">View all destinations</a></div>
+        <div class="grid grid-4" id="destinations"></div>
+      </div>
+    </section>
+
+    <!-- NEWS + TRACKING -->
+    <section class="section tint">
+      <div class="container split">
+        <div>
+          <div class="section-head"><h2>Latest cruise news</h2><a href="news.html">All news</a></div>
+          <div class="note">
+            <h3>News feed coming soon</h3>
+            <p>Headlines will load from real publishers with source links and dates. Nothing is shown until that feed is connected.</p>
+          </div>
+        </div>
+        <div>
+          <div class="section-head"><h2>Live ship tracking</h2><a href="tracking.html">Open tracker</a></div>
+          <div class="map-preview" role="img" aria-label="World map placeholder for ship tracking">
+            <svg viewBox="0 0 400 200" aria-hidden="true"><g fill="none" stroke="#20C5C0" stroke-opacity=".35"><path d="M0 100h400M0 50h400M0 150h400M100 0v200M200 0v200M300 0v200"/><ellipse cx="200" cy="100" rx="180" ry="80"/></g></svg>
+            <p><strong>Tracking is not live yet.</strong> We will only show real AIS positions, and we will say clearly when data is unavailable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANNING -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>Plan your cruise</h2><a href="planning.html">Planning center</a></div>
+        <div class="grid grid-4">
+          <a class="tool" href="planning.html#first-time"><h3>First-time cruiser guide</h3><p>What to expect from booking to boarding.</p></a>
+          <a class="tool" href="planning.html#packing"><h3>Packing checklist</h3><p>Tick off what you have packed.</p></a>
+          <a class="tool" href="planning.html#budget"><h3>Budget calculator</h3><p>Add up fares, excursions and extras.</p></a>
+          <a class="tool" href="planning.html#countdown"><h3>Cruise countdown</h3><p>Count the days until you sail.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISONS -->
+    <section class="section tint">
+      <div class="container">
+        <div class="section-head"><h2>Featured comparisons</h2><a href="comparisons.html">Open comparison tool</a></div>
+        <div class="grid grid-3" id="comparisons"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
